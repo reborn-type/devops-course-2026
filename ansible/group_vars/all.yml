@@ -1,0 +1,7 @@
+---
+app_image: "ghcr.io/reborn-type/devops-ci-app"
+app_tag: "96d1f0137b789fd9363c9a5d29be5437151e69a9"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
+
